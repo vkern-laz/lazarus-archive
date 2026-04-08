@@ -1,0 +1,6 @@
+*.krg
+*.raw
+*.enc
+/exports/
+/subjects/
+/phase_12/
